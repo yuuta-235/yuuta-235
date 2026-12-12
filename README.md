@@ -5,5 +5,5 @@ var me = new
     Location = "Software Enginering @ UIT - VNU-HCM",
 };
 
-Console.WriteLine($"Hello, I'm {me.WhoAmI}!");
+Console.WriteLine($"Hello, I'm {me.Name}!");
 ```
